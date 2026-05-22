@@ -1,0 +1,112 @@
+body {
+   font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Kotak biodata dengan sedikit efek transparan */
+.kartu-biodata {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Teks Judul */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 5px;
+    margin-top: 0;
+}
+
+/* Teks Sub-judul */
+h2 {
+    color: #2980b9;
+    text-align: center;
+    font-size: 15px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Pengaturan bentuk tabel bergaris */
+.tabel-biodata {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabel-biodata th,
+.tabel-biodata td {
+    border: 1px solid #bdc3c7; 
+    padding: 12px;
+    text-align: left;
+}
+
+/* Mewarnai kolom bagian kiri */
+.tabel-biodata th {
+    background-color: #2980b9;
+    color: #ffffff;
+    width: 35%;
+}
+
+/* Mewarnai selang-seling baris tabel bagian kanan */
+.tabel-biodata tr:nth-child(even) td {
+    background-color: #ecf0f1;
+}
+
+.tabel-biodata tr:nth-child(odd) td {
+    background-color: #ffffff;
+}
+
+/* Foto Profil */
+.foto-profil {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.foto-profil img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #2980b9;
+}
+
+/* Audio */
+.audio-player {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Video YouTube */
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+/* Frame video */
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Efek hover video */
+.video-container:hover {
+    transform: scale(1.02);
+}
